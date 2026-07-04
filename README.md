@@ -120,13 +120,5 @@ npm run dev
 5. **View Live Updates**: Go back to the **Live Map** to see the newly generated, color-coded route lines connecting drivers to their deliveries!
 
 ---
-
-## 🔒 Deployment (Vercel Ready)
-
-This platform is architected specifically to be deployed on Vercel without Docker.
-- **Frontend**: Deploy directly to Vercel via GitHub integration.
-- **Backend**: Can be deployed as Vercel Serverless Python Functions, or hosted on a PaaS like Render/Railway.
-- **Database**: Swap the local SQLite `sql_app.db` connection string in `app/db/session.py` to a managed PostgreSQL provider like Supabase, Neon, or PlanetScale.
-
----
-*Built with ❤️ by AI for Next-Gen Logistics.*
+*Built with ❤️ by AI for Next-Gen Logistics.
+*
